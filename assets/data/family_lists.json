@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02",
+  "generated_at": "2026-12-03",
   "updated_at": "2026-10-30",
   "source": "src+mis",
   "note": "三份觀察清單：清單甲（自選群組二～五，24 檔）、清單乙（群組一／四，32 檔）、共同關注（重疊標的＋助手精選，21 檔）。價格與基本面由每日 CI 刷新；清單成員本身由助手維護。",
@@ -198,13 +198,13 @@
           "industry": "半導體業",
           "category": "電子",
           "group": "群組三",
-          "close": 95.4,
-          "change": -4.6,
-          "pct": -4.6,
+          "close": 71.3,
+          "change": 0.3,
+          "pct": 0.42,
           "yield": null,
           "pe": 9.39,
           "pb": 2.58,
-          "live": false
+          "live": true
         },
         {
           "id": "2812",
@@ -212,13 +212,13 @@
           "industry": "金融保險",
           "category": "金融",
           "group": "群組四",
-          "close": 18.6,
-          "change": -0.05,
-          "pct": -0.27,
+          "close": 15.85,
+          "change": 0.0,
+          "pct": 0.0,
           "yield": 5.7,
           "pe": 11.07,
           "pb": 1.17,
-          "live": false
+          "live": true
         },
         {
           "id": "2881",
@@ -542,13 +542,13 @@
           "industry": "ETF",
           "category": "ETF",
           "group": "群組一",
-          "close": 13.8,
-          "change": -0.56,
-          "pct": -3.9,
+          "close": 12.01,
+          "change": 0.3,
+          "pct": 2.56,
           "yield": null,
           "pe": null,
           "pb": null,
-          "live": false
+          "live": true
         },
         {
           "id": "2324",
