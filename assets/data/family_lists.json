@@ -58,13 +58,13 @@
           "industry": "半導體業",
           "category": "電子",
           "group": "群組二",
-          "close": 111.5,
-          "change": -4.0,
-          "pct": -3.46,
+          "close": 93.5,
+          "change": 0.6,
+          "pct": 0.65,
           "yield": 2.34,
           "pe": 16.47,
           "pb": 2.97,
-          "live": false
+          "live": true
         },
         {
           "id": "6168",
@@ -86,13 +86,13 @@
           "industry": "金融保險",
           "category": "金融",
           "group": "群組三",
-          "close": 75.8,
-          "change": 0.5,
-          "pct": 0.66,
+          "close": 64.8,
+          "change": -1.7,
+          "pct": -2.56,
           "yield": 3.3,
           "pe": 18.13,
           "pb": 2.17,
-          "live": false
+          "live": true
         },
         {
           "id": "8284",
@@ -240,13 +240,13 @@
           "industry": "金融保險",
           "category": "金融",
           "group": "群組四",
-          "close": 116.0,
-          "change": -0.5,
-          "pct": -0.43,
+          "close": 99.6,
+          "change": -2.4,
+          "pct": -2.35,
           "yield": 3.37,
           "pe": 13.68,
           "pb": 1.67,
-          "live": false
+          "live": true
         },
         {
           "id": "1904",
@@ -514,13 +514,13 @@
           "industry": "化學工業",
           "category": "傳產",
           "group": "群組一",
-          "close": 10.55,
-          "change": -0.4,
-          "pct": -3.65,
+          "close": 8.13,
+          "change": 0.18,
+          "pct": 2.26,
           "yield": null,
           "pe": 17.88,
           "pb": 0.59,
-          "live": false
+          "live": true
         },
         {
           "id": "6443",
@@ -556,13 +556,13 @@
           "industry": "電子工業",
           "category": "電子",
           "group": "群組一",
-          "close": 35.2,
-          "change": -1.45,
-          "pct": -3.96,
+          "close": 26.65,
+          "change": 0.45,
+          "pct": 1.72,
           "yield": 4.1,
           "pe": 17.69,
           "pb": 1.09,
-          "live": false
+          "live": true
         },
         {
           "id": "6116",
@@ -682,13 +682,13 @@
           "industry": "ETF",
           "category": "ETF",
           "group": "群組四",
-          "close": 55.85,
-          "change": -1.05,
-          "pct": -1.85,
+          "close": 48.76,
+          "change": 0.74,
+          "pct": 1.54,
           "yield": null,
           "pe": null,
           "pb": null,
-          "live": false
+          "live": true
         },
         {
           "id": "009816",
@@ -861,13 +861,13 @@
           "industry": "ETF",
           "category": "ETF",
           "group": "共同關注",
-          "close": 55.85,
-          "change": -1.05,
-          "pct": -1.85,
+          "close": 48.76,
+          "change": 0.74,
+          "pct": 1.54,
           "yield": null,
           "pe": null,
           "pb": null,
-          "live": false,
+          "live": true,
           "status": ""
         },
         {
@@ -921,13 +921,13 @@
           "industry": "電子工業",
           "category": "電子",
           "group": "共同關注",
-          "close": 35.2,
-          "change": -1.45,
-          "pct": -3.96,
+          "close": 26.65,
+          "change": 0.45,
+          "pct": 1.72,
           "yield": 4.1,
           "pe": 17.69,
           "pb": 1.09,
-          "live": false,
+          "live": true,
           "status": ""
         },
         {
@@ -1056,13 +1056,13 @@
           "industry": "電機機械",
           "category": "傳產",
           "group": "助手精選",
-          "close": 185.5,
-          "change": -2.5,
-          "pct": -1.33,
+          "close": 170.0,
+          "change": 4.5,
+          "pct": 2.72,
           "yield": 2.96,
           "pe": 25.55,
           "pb": 2.5,
-          "live": false,
+          "live": true,
           "status": "可建倉"
         },
         {
