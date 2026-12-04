@@ -184,13 +184,13 @@
           "industry": "電器電纜",
           "category": "傳產",
           "group": "群組三",
-          "close": 35.3,
-          "change": -1.5,
-          "pct": -4.08,
+          "close": 28.0,
+          "change": -0.75,
+          "pct": -2.61,
           "yield": 1.98,
           "pe": 13.03,
           "pb": 1.48,
-          "live": false
+          "live": true
         },
         {
           "id": "2337",
@@ -212,13 +212,13 @@
           "industry": "金融保險",
           "category": "金融",
           "group": "群組四",
-          "close": 16.1,
-          "change": 0.05,
-          "pct": 0.31,
+          "close": 18.6,
+          "change": -0.05,
+          "pct": -0.27,
           "yield": 5.7,
           "pe": 11.07,
           "pb": 1.17,
-          "live": true
+          "live": false
         },
         {
           "id": "2881",
@@ -296,13 +296,13 @@
           "industry": "鋼鐵工業",
           "category": "傳產",
           "group": "群組四",
-          "close": 19.25,
-          "change": -0.2,
-          "pct": -1.03,
+          "close": 17.5,
+          "change": -0.15,
+          "pct": -0.85,
           "yield": 0.78,
           "pe": null,
           "pb": 0.98,
-          "live": false
+          "live": true
         },
         {
           "id": "3323",
@@ -360,13 +360,13 @@
           "industry": "通信網路業",
           "category": "電信網路",
           "group": "群組一",
-          "close": 160.0,
+          "close": 161.5,
           "change": 2.0,
-          "pct": 1.27,
+          "pct": 1.25,
           "yield": 3.25,
           "pe": 31.43,
           "pb": 3.39,
-          "live": false
+          "live": true
         },
         {
           "id": "4904",
@@ -430,13 +430,13 @@
           "industry": "貿易百貨",
           "category": "傳產",
           "group": "群組一",
-          "close": 9.14,
-          "change": -0.02,
-          "pct": -0.22,
+          "close": 11.0,
+          "change": -0.15,
+          "pct": -1.35,
           "yield": null,
           "pe": null,
           "pb": 0.7,
-          "live": true
+          "live": false
         },
         {
           "id": "2371",
@@ -682,13 +682,13 @@
           "industry": "ETF",
           "category": "ETF",
           "group": "群組四",
-          "close": 48.47,
-          "change": -0.52,
-          "pct": -1.06,
+          "close": 55.85,
+          "change": -1.05,
+          "pct": -1.85,
           "yield": null,
           "pe": null,
           "pb": null,
-          "live": true
+          "live": false
         },
         {
           "id": "009816",
@@ -696,13 +696,13 @@
           "industry": "ETF",
           "category": "ETF",
           "group": "群組四",
-          "close": 14.25,
-          "change": -0.27,
-          "pct": -1.86,
+          "close": 15.67,
+          "change": -0.34,
+          "pct": -2.12,
           "yield": null,
           "pe": null,
           "pb": null,
-          "live": true
+          "live": false
         },
         {
           "id": "0050",
@@ -816,13 +816,13 @@
           "industry": "通信網路業",
           "category": "電信網路",
           "group": "共同關注",
-          "close": 160.0,
+          "close": 161.5,
           "change": 2.0,
-          "pct": 1.27,
+          "pct": 1.25,
           "yield": 3.25,
           "pe": 31.43,
           "pb": 3.39,
-          "live": false,
+          "live": true,
           "status": ""
         },
         {
@@ -861,13 +861,13 @@
           "industry": "ETF",
           "category": "ETF",
           "group": "共同關注",
-          "close": 48.47,
-          "change": -0.52,
-          "pct": -1.06,
+          "close": 55.85,
+          "change": -1.05,
+          "pct": -1.85,
           "yield": null,
           "pe": null,
           "pb": null,
-          "live": true,
+          "live": false,
           "status": ""
         },
         {
@@ -936,13 +936,13 @@
           "industry": "食品工業",
           "category": "傳產",
           "group": "助手精選",
-          "close": 76.0,
-          "change": -0.7,
-          "pct": -0.91,
+          "close": 80.2,
+          "change": 1.2,
+          "pct": 1.52,
           "yield": 3.96,
           "pe": 19.37,
           "pb": 3.34,
-          "live": true,
+          "live": false,
           "status": "觀察中"
         },
         {
